@@ -6,13 +6,13 @@
   },
   {
     "asset": "Bitcoin",
-    "total_percent": -51.93198687147023,
-    "avg_daily_percent": -0.21713875998987664
+    "total_percent": -53.25082036894386,
+    "avg_daily_percent": -0.22470971643407944
   },
   {
     "asset": "Ethereum",
-    "total_percent": -55.08202432439098,
-    "avg_daily_percent": -0.23720549870133167
+    "total_percent": -57.01464226767497,
+    "avg_daily_percent": -0.24948431843972996
   },
   {
     "asset": "S&P 500",
@@ -26,7 +26,7 @@
   },
   {
     "asset": "Gold",
-    "total_percent": -19.21704035083488,
-    "avg_daily_percent": -0.09194224948751994
+    "total_percent": -19.60220707294861,
+    "avg_daily_percent": -0.09359714105552364
   }
 ]
