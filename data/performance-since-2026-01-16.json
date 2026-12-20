@@ -1,13 +1,18 @@
 [
   {
+    "asset": "LIG1",
+    "total_percent": 59.072081130624454,
+    "avg_daily_percent": 0.25397621166691753
+  },
+  {
     "asset": "Bitcoin",
-    "total_percent": -51.367136674977964,
-    "avg_daily_percent": -0.21179618395358313
+    "total_percent": -51.123449226618035,
+    "avg_daily_percent": -0.2103292147591529
   },
   {
     "asset": "Ethereum",
-    "total_percent": -53.278639843965856,
-    "avg_daily_percent": -0.22356405628638498
+    "total_percent": -53.52684403122492,
+    "avg_daily_percent": -0.2251271875031713
   },
   {
     "asset": "S&P 500",
