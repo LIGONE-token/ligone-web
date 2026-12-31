@@ -6,27 +6,27 @@
   },
   {
     "asset": "Bitcoin",
-    "total_percent": -46.743230547946226,
-    "avg_daily_percent": -0.17933907006921768
+    "total_percent": -48.46665434377344,
+    "avg_daily_percent": -0.18869385695877705
   },
   {
     "asset": "Ethereum",
-    "total_percent": -50.620869572658044,
-    "avg_daily_percent": -0.20083575031411005
+    "total_percent": -51.91387583830558,
+    "avg_daily_percent": -0.2083798888679489
   },
   {
     "asset": "S&P 500",
-    "total_percent": 5.64019632537216,
-    "avg_daily_percent": 0.02286459683262798
+    "total_percent": 4.691637456607056,
+    "avg_daily_percent": 0.01902631484587136
   },
   {
     "asset": "Alphabet",
-    "total_percent": -14.530306729403408,
-    "avg_daily_percent": -0.06539874633922915
+    "total_percent": -14.77272727272727,
+    "avg_daily_percent": -0.06630527013574694
   },
   {
     "asset": "Gold",
-    "total_percent": -22.44418166561989,
-    "avg_daily_percent": -0.10541007765973998
+    "total_percent": -21.90233758517216,
+    "avg_daily_percent": -0.10252419648520972
   }
 ]
